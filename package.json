@@ -1,0 +1,10 @@
+{
+  "name": "rs-posts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "start cmd /k npm run server && start cmd /k npm run client"
+  }
+}
